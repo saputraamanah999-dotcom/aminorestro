@@ -1,0 +1,13 @@
+node_modules
+.next
+.env*.local
+.vercel
+.DS_Store
+npm-debug.log*
+
+*.tsbuildinfo
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf

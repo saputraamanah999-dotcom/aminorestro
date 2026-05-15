@@ -1,0 +1,3 @@
+import { Mail, MapPin, Phone } from "lucide-react";
+import { Section } from "@/components/Section";
+export default function ContactPage() { return <Section eyebrow="contact" title="Hubungi AMINO"><div className="grid gap-5 md:grid-cols-3"><div className="premium-card rounded-3xl p-6"><Phone className="text-[#d9a441]"/><h3 className="mt-3 font-bold">WhatsApp</h3><p>Atur di Supabase cafe_settings.</p></div><div className="premium-card rounded-3xl p-6"><Mail className="text-[#d9a441]"/><h3 className="mt-3 font-bold">Email</h3><p>aminoresto@gmail.com</p></div><div className="premium-card rounded-3xl p-6"><MapPin className="text-[#1f8f85]"/><h3 className="mt-3 font-bold">Alamat</h3><p>Dikelola dari admin setting café.</p></div></div></Section>; }
