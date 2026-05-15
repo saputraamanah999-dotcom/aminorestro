@@ -1,0 +1,2 @@
+import { NextResponse } from "next/server";
+export async function POST(request: Request) { const payload = await request.json(); const url = process.env.WHATSAPP_API_URL; const token = process.env.WHATSAPP_API_TOKEN; if (!url || !token) return NextResponse.json({ ok: true, skipped: "WhatsApp env not configured" }); const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json", authorization: `Bearer ${token}` }, body: JSON.stringify(payload) }); return NextResponse.json({ ok: res.ok }); }
