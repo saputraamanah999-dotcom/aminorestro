@@ -1,0 +1,2 @@
+import { NextResponse } from "next/server";
+export async function POST(request: Request) { const payload = await request.json(); const webhook = process.env.SMTP_WEBHOOK_URL; if (!webhook) return NextResponse.json({ ok: true, skipped: "SMTP_WEBHOOK_URL not configured" }); const res = await fetch(webhook, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ to: process.env.ADMIN_EMAIL, ...payload }) }); return NextResponse.json({ ok: res.ok }); }
